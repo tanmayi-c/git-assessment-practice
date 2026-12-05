@@ -5,3 +5,4 @@ Installation notes go here.
 
  Section B: license details.
 Staged line.
+Unstaged line.
