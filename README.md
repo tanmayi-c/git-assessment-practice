@@ -2,3 +2,5 @@
 Second line
 Installation notes go here.
  Section A: usage notes.
+
+ Section B: license details.
