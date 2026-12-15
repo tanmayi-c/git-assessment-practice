@@ -5,3 +5,4 @@ Main-only line
 Feature merge line
 Draft PR line
 Second Draft PR line
+Reviewed: draft line is now specific
